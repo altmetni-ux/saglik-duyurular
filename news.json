@@ -1,1 +1,51 @@
-{"items":[{"source":"Sağlık Bakanlığı","title":"38.000 personel istihdamına ilişkin duyuru","url":"https://yhgm.saglik.gov.tr/15894/TR-129242/38000-personel-istihdamina-iliskin-duyuru.html","found":"2026-12-16"},{"source":"ÖSYM","title":"KPSS Lisans branş sıralamaları AİS’te","url":"https://osym.gov.tr/2026-kpss-lisans-sinavi-brans-bazinda-siralamalar","found":"2026-11-04"}]}
+{
+  "items": [
+    {
+      "source": "ÖSYM",
+      "title": "29 Aralık 2026 KPSS-2026/3: Sağlık Bakanlığının Sözleşmeli Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar",
+      "url": "https://www.osym.gov.tr/kpss-20263-saglik-bakanliginin-sozlesmeli-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
+      "found": "2026-12-29"
+    },
+    {
+      "source": "ÖSYM",
+      "title": "29 Aralık 2026 KPSS-2026/3: Sağlık Bakanlığının Sözleşmeli Personel Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+      "url": "https://www.osym.gov.tr/kpss-20263-saglik-bakanliginin-sozlesmeli-personel-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+      "found": "2026-12-29"
+    },
+    {
+      "source": "ÖSYM",
+      "title": "4 Kasım 2026 2026 KPSS Lisans Sınavı: Branş Bazında Sıralamalar",
+      "url": "https://www.osym.gov.tr/2026-kpss-lisans-sinavi-brans-bazinda-siralamalar",
+      "found": "2026-12-29"
+    },
+    {
+      "source": "Sağlık Bakanlığı",
+      "title": "Ebe Hemşire Atama Daire Başkanlığı",
+      "url": "https://yhgm.saglik.gov.tr/TR-34888/ebe-hemsire-atama-daire-baskanligi.html",
+      "found": "2026-12-29"
+    },
+    {
+      "source": "Sağlık Bakanlığı",
+      "title": "38.000 Personel İstihdamına İlişkin Duyuru",
+      "url": "https://yhgm.saglik.gov.tr/TR-129242/38000-personel-istihdamina-iliskin-duyuru.html",
+      "found": "2026-12-29"
+    },
+    {
+      "source": "Sağlık Bakanlığı",
+      "title": "38.000 personel istihdamına ilişkin duyuru",
+      "url": "https://yhgm.saglik.gov.tr/15894/TR-129242/38000-personel-istihdamina-iliskin-duyuru.html",
+      "found": "2026-12-16"
+    },
+    {
+      "source": "ÖSYM",
+      "title": "KPSS Lisans branş sıralamaları AİS’te",
+      "url": "https://osym.gov.tr/2026-kpss-lisans-sinavi-brans-bazinda-siralamalar",
+      "found": "2026-11-04"
+    }
+  ],
+  "checked": "2026-12-29T15:37+03:00",
+  "matched": {
+    "ÖSYM": 3,
+    "Sağlık Bakanlığı": 4
+  }
+}
