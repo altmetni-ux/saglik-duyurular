@@ -1,0 +1,30 @@
+name: Resmi duyurular
+on:
+  schedule:
+    - cron: '17 */4 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['bot.py', 'test_bot.py', '.github/workflows/duyuru.yml']
+permissions:
+  contents: write
+concurrency:
+  group: news
+  cancel-in-progress: false
+jobs:
+  news:
+    if: github.event.repository.private == false && github.ref == 'refs/heads/main'
+    timeout-minutes: 3
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m unittest -v
+      - run: python3 bot.py
+      - name: Update news only
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add news.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Duyuru listesini yenile"
+          git push origin HEAD:main
